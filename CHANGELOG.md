@@ -17,6 +17,7 @@
 - Translations can now reorder month and year headings by [Abasing](https://github.com/Abasing)
 - The .deb package now pulls in the libdecor cairo plugin so Minecraft 26.3+ windows get a title bar on GNOME Wayland by [Wyvest](https://github.com/Wyvest)
 - Built-in versions can be edited like instances: name, description, tags and background image by [simply-sunny](https://github.com/simply-sunny)
+- Java 25 builds older than 25.0.5 are replaced with a newer one, since they have G1 bugs that corrupt the heap and crash the game by [Wyvest](https://github.com/Wyvest)
 - The launch log no longer contains access tokens or secret environment values by [r00tkrnl](https://github.com/r00tkrnl)
 - The System theme follows your desktop's dark mode on Linux by [tunaseckin](https://github.com/tunaseckin)
 - Dropping in mods that the bundles already ship no longer crashes the launcher after pressing install by [LynithDev](https://github.com/LynithDev)
@@ -24,27 +25,21 @@
 - Fixed multiple lines in social input by [rozwader](https://github.com/rozwader)
 - The crash dialog can now install OneConfig when a mod asks for it as `oneconfigv1` by [Abasing](https://github.com/Abasing)
 - Saved sign in tokens can no longer be read by other users of the computer by [r00tkrnl](https://github.com/r00tkrnl)
+- Resource packs and shaders copied into an instance folder now show up on the Textures and Shaders pages right away instead of after the next launch by [Wyvest](https://github.com/Wyvest)
 - Links only open when they are valid and use an allowed scheme by [r00tkrnl](https://github.com/r00tkrnl)
 - Scrolling over a popup on the Versions page no longer sends the page back to Home by [simply-sunny](https://github.com/simply-sunny)
 - Showing hidden packages now stays on after searching or leaving the page by [LynithDev](https://github.com/LynithDev)
 - Search bars have an X to clear them by [simply-sunny](https://github.com/simply-sunny)
 - Ctrl/Cmd+, opens Settings, and Ctrl/Cmd+F or Ctrl/Cmd+L jumps to the search on screen by [simply-sunny](https://github.com/simply-sunny)
+- Toggles no longer flash off when list rows scroll into view by [Wyvest](https://github.com/Wyvest)
 - Discord Rich Presence now follows the launcher language by [LynithDev](https://github.com/LynithDev)
 - Playtime and countdown durations now take their unit letters from the locale by [LynithDev](https://github.com/LynithDev)
+- "Don't show again?" in the updates popup is now remembered when you press Cancel or close the popup, not only Proceed by [Wyvest](https://github.com/Wyvest)
 - Launch requests that name a path instead of an instance are ignored by [r00tkrnl](https://github.com/r00tkrnl)
 - Verify and repair now clears Fabric's cached mod jars, so a corrupt one no longer keeps crashing the game by [Wyvest](https://github.com/Wyvest)
 - Automatic Java on Windows on ARM now uses native Java for Minecraft 1.21.2 and newer, and installs it when only an emulated x64 one is found by [Wyvest](https://github.com/Wyvest)
 - Windows on ARM installs of the x64 launcher now update to the ARM64 build by [Wyvest](https://github.com/Wyvest)
 - ZGC is no longer picked automatically on machines with fewer than 12 cores, matching Poly+ by [Abasing](https://github.com/Abasing)
-
-## 2.13.2 (2026-11-29)
-
-### Fixes
-
-- Java 25 builds older than 25.0.5 are replaced with a newer one, since they have G1 bugs that corrupt the heap and crash the game by [Wyvest](https://github.com/Wyvest)
-- Resource packs and shaders copied into an instance folder now show up on the Textures and Shaders pages right away instead of after the next launch by [Wyvest](https://github.com/Wyvest)
-- Toggles no longer flash off when list rows scroll into view by [Wyvest](https://github.com/Wyvest)
-- "Don't show again?" in the updates popup is now remembered when you press Cancel or close the popup, not only Proceed by [Wyvest](https://github.com/Wyvest)
 
 ## 2.13.1 (2026-11-28)
 
